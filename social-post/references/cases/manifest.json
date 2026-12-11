@@ -6,6 +6,12 @@
       "title": "虛構烘焙品牌的兩版新品貼文",
       "path": "case-01.md",
       "sha256": "c56e184cf261196431efc9b22953fdde59d562b8fe6abec48fc88f2821d56642"
+    },
+    {
+      "case_id": 2,
+      "title": "虛構房仲的跨頻道看屋範例（事實來源欄位）",
+      "path": "case-02.md",
+      "sha256": "43573f65d377118003d16825f64e7b72bb3e2bbbbe1c1d33bc741925415ce1fe"
     }
   ]
 }
